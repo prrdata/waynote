@@ -1,0 +1,480 @@
+{
+  "pack_version": "2026.12.1",
+  "generated_at": "2026-12-22T20:00:00Z",
+  "attributions": [
+    "© OpenStreetMap contributors (ODbL 1.0)",
+    "Wikidata structured metadata (CC0 1.0)",
+    "Wikipedia & Wikivoyage summaries (CC BY-SA 4.0)",
+    "Official museum & tourism press facts where openly published"
+  ],
+  "areas": [
+    {
+      "id": "ae",
+      "parent_id": null,
+      "level": "country",
+      "name_en": "United Arab Emirates",
+      "name_ar": "الإمارات العربية المتحدة",
+      "subtitle_en": "Seven emirates · Gulf coast & desert heritage",
+      "subtitle_ar": "سبع إمارات · ساحل الخليج وتراث الصحراء",
+      "accent_hex_light": "#A97723",
+      "accent_hex_dark": "#E2B35F",
+      "landmark_key": "uae",
+      "anchor_lat": 24.4539,
+      "anchor_lng": 54.3773,
+      "entry_radius_m": 15000,
+      "exit_buffer_m": 500,
+      "min_dwell_sec": 300,
+      "license_class": "ODbL-1.0",
+      "pack_region_id": "ae-core",
+      "polygon": [[51.58, 22.63], [56.38, 22.63], [56.38, 26.08], [51.58, 26.08], [51.58, 22.63]],
+      "must_see": ["Sheikh Zayed Grand Mosque", "Al Fahidi Historic District", "Saadiyat Cultural District"],
+      "must_try": ["Machboos spiced rice", "Luqaimat with date syrup", "Arabic qahwa & khalas dates"],
+      "customs_en": "Dress modestly in heritage sites and mosques; ask before photographing people; Friday midday is quieter around prayer times.",
+      "scenery_en": "Turquoise Gulf shallows, terracotta Liwa desert dunes, limestone flats, and coastal mangrove channels.",
+      "facts": [
+        {
+          "id": "fact-ae-history-1",
+          "fact_type": "history",
+          "locale": "en",
+          "claim_text": "Formed in December 1971 from a federation of seven emirates, the UAE bridges Arabian maritime pearl-diving heritage with contemporary architecture. Modern cities grew around natural creeks, desert oases, and coastal islands.",
+          "confidence": 0.98,
+          "verification_status": "verified",
+          "ai_summarized": false,
+          "check_cadence_days": 90,
+          "last_verified_at": "2026-12-10T08:00:00Z",
+          "expires_at": "2027-03-10T08:00:00Z",
+          "sources": [
+            {"source_type": "wikipedia", "source_name": "Wikipedia · UAE", "source_url": "https://en.wikipedia.org/wiki/United_Arab_Emirates", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-10T08:00:00Z"},
+            {"source_type": "wikidata", "source_name": "Wikidata · Q878", "source_url": "https://www.wikidata.org/wiki/Q878", "license_id": "CC0-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-08T08:00:00Z"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae-auh",
+      "parent_id": "ae",
+      "level": "city",
+      "name_en": "Abu Dhabi",
+      "name_ar": "أبوظبي",
+      "subtitle_en": "Capital emirate · Islands, mangroves & culture",
+      "subtitle_ar": "العاصمة · جزر وقرم وثقافة",
+      "accent_hex_light": "#C26D4A",
+      "accent_hex_dark": "#E59573",
+      "landmark_key": "corniche",
+      "anchor_lat": 24.4667,
+      "anchor_lng": 54.3667,
+      "entry_radius_m": 8000,
+      "exit_buffer_m": 400,
+      "min_dwell_sec": 300,
+      "license_class": "ODbL-1.0",
+      "pack_region_id": "ae-auh",
+      "polygon": [[54.22, 24.28], [54.78, 24.28], [54.78, 24.62], [54.22, 24.62], [54.22, 24.28]],
+      "must_see": ["Corniche 8 km seafront", "Louvre Abu Dhabi", "Qasr Al Hosn stone fort"],
+      "must_try": ["Balaleet sweet vermicelli", "Fresh grilled hammour", "Karak chai at sunset"],
+      "customs_en": "Calm pace and wide public promenades; keep swimwear on beaches rather than adjacent streets.",
+      "scenery_en": "Calm aquamarine lagoon channels, mangrove parks, and wide sandy bays.",
+      "facts": [
+        {
+          "id": "fact-auh-history-1",
+          "fact_type": "history",
+          "locale": "en",
+          "claim_text": "Built on an island settlement historically linked to Bani Yas tribes and pearl trade, Abu Dhabi became the UAE capital in 1971. Today its walkable waterfront grid pairs civic parks with major cultural museums across nearby islands.",
+          "confidence": 0.96,
+          "verification_status": "verified",
+          "ai_summarized": false,
+          "check_cadence_days": 90,
+          "last_verified_at": "2026-12-14T08:00:00Z",
+          "expires_at": "2027-03-14T08:00:00Z",
+          "sources": [
+            {"source_type": "wikipedia", "source_name": "Wikipedia · Abu Dhabi", "source_url": "https://en.wikipedia.org/wiki/Abu_Dhabi", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-14T08:00:00Z"},
+            {"source_type": "wikivoyage", "source_name": "Wikivoyage · Abu Dhabi", "source_url": "https://en.wikivoyage.org/wiki/Abu_Dhabi", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-11T08:00:00Z"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae-dxb",
+      "parent_id": "ae",
+      "level": "city",
+      "name_en": "Dubai",
+      "name_ar": "دبي",
+      "subtitle_en": "Creek trading port to vertical skyline",
+      "subtitle_ar": "ميناء الخور التجاري وأفق معماري",
+      "accent_hex_light": "#1F7A7A",
+      "accent_hex_dark": "#56BFC0",
+      "landmark_key": "burj",
+      "anchor_lat": 25.2048,
+      "anchor_lng": 55.2708,
+      "entry_radius_m": 8000,
+      "exit_buffer_m": 400,
+      "min_dwell_sec": 300,
+      "license_class": "ODbL-1.0",
+      "pack_region_id": "ae-dxb",
+      "polygon": [[55.02, 24.92], [55.56, 24.92], [55.56, 25.36], [55.02, 25.36], [55.02, 24.92]],
+      "must_see": ["Burj Khalifa & Fountain Lake", "Dubai Creek abra crossing", "Al Fahidi courtyards"],
+      "must_try": ["Emirati harees", "Regag crisp flatbread", "Spice-route karak tea"],
+      "customs_en": "Cosmopolitan and welcoming; respect quiet zones on the Metro and modest dress inside heritage quarters and malls.",
+      "scenery_en": "Golden-hour skyline reflections, salt-water creek inlets, and desert horizon.",
+      "facts": [
+        {
+          "id": "fact-dxb-history-1",
+          "fact_type": "history",
+          "locale": "en",
+          "claim_text": "Long established as a merchant port along Dubai Creek, the city expanded into a global aviation, trade, and design hub over the past half-century. Distinct neighborhoods shift quickly from wind-tower alleys to gleaming downtown plazas.",
+          "confidence": 0.97,
+          "verification_status": "verified",
+          "ai_summarized": false,
+          "check_cadence_days": 90,
+          "last_verified_at": "2026-12-15T08:00:00Z",
+          "expires_at": "2027-03-15T08:00:00Z",
+          "sources": [
+            {"source_type": "wikipedia", "source_name": "Wikipedia · Dubai", "source_url": "https://en.wikipedia.org/wiki/Dubai", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-15T08:00:00Z"},
+            {"source_type": "wikidata", "source_name": "Wikidata · Q612", "source_url": "https://www.wikidata.org/wiki/Q612", "license_id": "CC0-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-09T08:00:00Z"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae-auh-corniche",
+      "parent_id": "ae-auh",
+      "level": "district",
+      "name_en": "Corniche",
+      "name_ar": "الكورنيش",
+      "subtitle_en": "8 km seafront promenade & parks",
+      "subtitle_ar": "واجهة بحرية بطول 8 كم وحدائق",
+      "accent_hex_light": "#C26D4A",
+      "accent_hex_dark": "#E59573",
+      "landmark_key": "corniche",
+      "anchor_lat": 24.4770,
+      "anchor_lng": 54.3420,
+      "entry_radius_m": 1200,
+      "exit_buffer_m": 250,
+      "min_dwell_sec": 300,
+      "license_class": "ODbL-1.0",
+      "pack_region_id": "ae-auh",
+      "polygon": [[54.318, 24.462], [54.365, 24.462], [54.365, 24.492], [54.318, 24.492], [54.318, 24.462]],
+      "must_see": ["Corniche Beach boardwalk", "Qasr Al Hosn (inland)", "Sunset cycling path"],
+      "must_try": ["Seaside karak chai", "Grilled Emirati sea bream", "Saffron ice cream walk"],
+      "facts": [
+        {
+          "id": "fact-corniche-history-1",
+          "fact_type": "history",
+          "locale": "en",
+          "claim_text": "Stretching roughly 8 kilometers along Abu Dhabi’s northwestern shoreline, the Corniche evolved from a quiet sea wall into a tree-lined civic promenade. Separate cycling paths, shaded lawns, and beaches anchor daily evening walks.",
+          "confidence": 0.95,
+          "verification_status": "verified",
+          "ai_summarized": false,
+          "check_cadence_days": 90,
+          "last_verified_at": "2026-12-12T08:00:00Z",
+          "expires_at": "2027-03-12T08:00:00Z",
+          "sources": [
+            {"source_type": "wikipedia", "source_name": "Wikipedia · Corniche Road", "source_url": "https://en.wikipedia.org/wiki/Corniche_Road,_Abu_Dhabi", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-12T08:00:00Z"},
+            {"source_type": "osm", "source_name": "OpenStreetMap · Corniche", "source_url": "https://www.openstreetmap.org", "license_id": "ODbL-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-18T08:00:00Z"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae-auh-reem",
+      "parent_id": "ae-auh",
+      "level": "district",
+      "name_en": "Al Reem Island",
+      "name_ar": "جزيرة الريم",
+      "subtitle_en": "Waterfront towers, canals & Reem Central Park",
+      "subtitle_ar": "أبراج وقنوات وحديقة الريم المركزية",
+      "accent_hex_light": "#C26D4A",
+      "accent_hex_dark": "#E59573",
+      "landmark_key": "reem",
+      "anchor_lat": 24.5000,
+      "anchor_lng": 54.4040,
+      "entry_radius_m": 1100,
+      "exit_buffer_m": 300,
+      "min_dwell_sec": 300,
+      "license_class": "ODbL-1.0",
+      "pack_region_id": "ae-auh",
+      "polygon": [[54.388, 24.486], [54.418, 24.486], [54.418, 24.516], [54.388, 24.516], [54.388, 24.486]],
+      "must_see": ["Reem Central Park", "Reem Mall & Snow Abu Dhabi", "Canal waterfront walk"],
+      "must_try": ["Specialty pour-over cafés", "Shawarma & mezze corners", "Fresh mango lassi"],
+      "facts": [
+        {
+          "id": "fact-reem-history-1",
+          "fact_type": "history",
+          "locale": "en",
+          "claim_text": "Master-planned as a residential and commercial island northeast of downtown Abu Dhabi, Al Reem saw initial tower handovers starting around 2007–2010. Bridges connect its canal-side parks and neighborhood cafés directly to Al Maryah Island.",
+          "confidence": 0.93,
+          "verification_status": "verified",
+          "ai_summarized": false,
+          "check_cadence_days": 90,
+          "last_verified_at": "2026-12-10T08:00:00Z",
+          "expires_at": "2027-03-10T08:00:00Z",
+          "sources": [
+            {"source_type": "wikipedia", "source_name": "Wikipedia · Al Reem Island", "source_url": "https://en.wikipedia.org/wiki/Al_Reem_Island", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-10T08:00:00Z"},
+            {"source_type": "wikidata", "source_name": "Wikidata · Q4704684", "source_url": "https://www.wikidata.org/wiki/Q4704684", "license_id": "CC0-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-08T08:00:00Z"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae-auh-saadiyat",
+      "parent_id": "ae-auh",
+      "level": "district",
+      "name_en": "Saadiyat Island",
+      "name_ar": "جزيرة السعديات",
+      "subtitle_en": "Cultural District · Museums & natural dunes",
+      "subtitle_ar": "المنطقة الثقافية · المتاحف والكثبان الطبيعية",
+      "accent_hex_light": "#C26D4A",
+      "accent_hex_dark": "#E59573",
+      "landmark_key": "louvre",
+      "anchor_lat": 24.5360,
+      "anchor_lng": 54.4140,
+      "entry_radius_m": 1600,
+      "exit_buffer_m": 300,
+      "min_dwell_sec": 300,
+      "license_class": "ODbL-1.0",
+      "pack_region_id": "ae-auh",
+      "polygon": [[54.392, 24.518], [54.455, 24.518], [54.455, 24.558], [54.392, 24.558], [54.392, 24.518]],
+      "must_see": ["Louvre Abu Dhabi dome", "Zayed National Museum", "Abrahamic Family House"],
+      "must_try": ["Museum terrace coffee", "Coastal Levantine lunch", "Date & tahini pastry"],
+      "facts": [
+        {
+          "id": "fact-saadiyat-history-1",
+          "fact_type": "history",
+          "locale": "en",
+          "claim_text": "A low-lying natural island northeast of the city core, Saadiyat was reshaped into Abu Dhabi’s Cultural District alongside protected turtle beaches. Louvre Abu Dhabi opened in November 2017, joined by the Abrahamic Family House in 2023 and Zayed National Museum in December 2025.",
+          "confidence": 0.99,
+          "verification_status": "verified",
+          "ai_summarized": false,
+          "check_cadence_days": 90,
+          "last_verified_at": "2026-12-18T08:00:00Z",
+          "expires_at": "2027-03-18T08:00:00Z",
+          "sources": [
+            {"source_type": "official_tourism", "source_name": "Louvre Abu Dhabi Press", "source_url": "https://www.louvreabudhabi.ae", "license_id": "Official-Open", "cache_allowed_offline": true, "retrieved_at": "2026-12-18T08:00:00Z"},
+            {"source_type": "official_tourism", "source_name": "Zayed National Museum", "source_url": "https://www.zayednationalmuseum.ae", "license_id": "Official-Open", "cache_allowed_offline": true, "retrieved_at": "2026-12-18T08:00:00Z"},
+            {"source_type": "wikipedia", "source_name": "Wikipedia · Saadiyat Island", "source_url": "https://en.wikipedia.org/wiki/Saadiyat_Island", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-18T08:00:00Z"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae-dxb-downtown",
+      "parent_id": "ae-dxb",
+      "level": "district",
+      "name_en": "Downtown Dubai",
+      "name_ar": "وسط مدينة دبي",
+      "subtitle_en": "Burj Khalifa, boulevard & fountain lake",
+      "subtitle_ar": "برج خليفة والبوليفارد وبحيرة النافورة",
+      "accent_hex_light": "#1F7A7A",
+      "accent_hex_dark": "#56BFC0",
+      "landmark_key": "burj",
+      "anchor_lat": 25.1972,
+      "anchor_lng": 55.2744,
+      "entry_radius_m": 1100,
+      "exit_buffer_m": 250,
+      "min_dwell_sec": 300,
+      "license_class": "ODbL-1.0",
+      "pack_region_id": "ae-dxb",
+      "polygon": [[55.263, 25.184], [55.291, 25.184], [55.291, 25.207], [55.263, 25.207], [55.263, 25.184]],
+      "must_see": ["Burj Khalifa & Burj Park", "Souk Al Bahar footbridge", "Evening fountain promenade"],
+      "must_try": ["Emirati breakfast platter", "Cardamom pistachio dessert", "Courtyard mezze dinner"],
+      "facts": [
+        {
+          "id": "fact-downtown-history-1",
+          "fact_type": "history",
+          "locale": "en",
+          "claim_text": "Anchored by Burj Khalifa — which stands 828 meters to its roof/tip and opened on January 4, 2010 — Downtown Dubai forms a walkable civic heart around a central lake. Landscaped boulevards link markets, art spaces, and retail wings.",
+          "confidence": 0.99,
+          "verification_status": "verified",
+          "ai_summarized": false,
+          "check_cadence_days": 90,
+          "last_verified_at": "2026-12-16T08:00:00Z",
+          "expires_at": "2027-03-16T08:00:00Z",
+          "sources": [
+            {"source_type": "wikipedia", "source_name": "Wikipedia · Burj Khalifa", "source_url": "https://en.wikipedia.org/wiki/Burj_Khalifa", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-16T08:00:00Z"},
+            {"source_type": "wikidata", "source_name": "Wikidata · Q12495", "source_url": "https://www.wikidata.org/wiki/Q12495", "license_id": "CC0-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-12T08:00:00Z"}
+          ]
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "louvre-auh", "area_id": "ae-auh-saadiyat", "category": "history",
+      "name_en": "Louvre Abu Dhabi", "name_ar": "اللوفر أبوظبي",
+      "summary_en": "Jean Nouvel’s perforated steel dome casts shifting “rain of light” patterns above galleries linking world civilizations.",
+      "lat": 24.5337, "lng": 54.3981, "osm_ref": "way/539609512", "wikidata_qid": "Q16743836",
+      "google_place_id": "ChIJ-8rH9c1nXj4R4uF8z4v7L1Q",
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Inaugurated Nov 8, 2017; opened to the public Nov 11, 2017.",
+      "hours_text": "Tue–Thu 10:00–18:30 · Fri–Sun 10:00–20:30",
+      "hours_last_checked": "2026-12-22T18:00:00Z",
+      "sources": [
+        {"source_type": "wikipedia", "source_name": "Wikipedia · Louvre Abu Dhabi", "source_url": "https://en.wikipedia.org/wiki/Louvre_Abu_Dhabi", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-17T08:00:00Z"},
+        {"source_type": "official_tourism", "source_name": "louvre.fr Press", "source_url": "https://www.louvre.fr", "license_id": "Official-Open", "cache_allowed_offline": true, "retrieved_at": "2026-12-10T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "znm-auh", "area_id": "ae-auh-saadiyat", "category": "history",
+      "name_en": "Zayed National Museum", "name_ar": "متحف زايد الوطني",
+      "summary_en": "Abu Dhabi’s national museum honoring UAE heritage, framed by sculptural falcon-wing solar thermal towers.",
+      "lat": 24.5368, "lng": 54.4060, "osm_ref": "way/znm-saadiyat", "wikidata_qid": "Q4115726",
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Opened to the public on December 3, 2025.",
+      "hours_text": "Daily 10:00–20:00",
+      "hours_last_checked": "2026-12-03T08:00:00Z",
+      "sources": [
+        {"source_type": "official_tourism", "source_name": "zayednationalmuseum.ae", "source_url": "https://www.zayednationalmuseum.ae", "license_id": "Official-Open", "cache_allowed_offline": true, "retrieved_at": "2026-12-15T08:00:00Z"},
+        {"source_type": "wikidata", "source_name": "Wikidata · Q4115726", "source_url": "https://www.wikidata.org/wiki/Q4115726", "license_id": "CC0-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-03T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "afh-auh", "area_id": "ae-auh-saadiyat", "category": "history",
+      "name_en": "Abrahamic Family House", "name_ar": "بيت العائلة الإبراهيمية",
+      "summary_en": "A quiet civic complex uniting a mosque, church, and synagogue around a shared elevated garden.",
+      "lat": 24.5416, "lng": 54.4048, "osm_ref": "way/afh-saadiyat", "wikidata_qid": "Q111943734",
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Inaugurated Feb 16, 2023; opened to visitors Mar 1, 2023.",
+      "hours_text": "Tue–Sun 10:00–17:00 (booking recommended)",
+      "hours_last_checked": "2026-12-21T10:00:00Z",
+      "sources": [
+        {"source_type": "wikipedia", "source_name": "Wikipedia · AFH", "source_url": "https://en.wikipedia.org/wiki/Abrahamic_Family_House", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-12T08:00:00Z"},
+        {"source_type": "wikivoyage", "source_name": "Wikivoyage · Abu Dhabi", "source_url": "https://en.wikivoyage.org/wiki/Abu_Dhabi", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-11T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "corniche-walk", "area_id": "ae-auh-corniche", "category": "scenery",
+      "name_en": "Corniche Seafront Walk", "name_ar": "ممشى الكورنيش البحري",
+      "summary_en": "Tree-shaded waterfront promenade with calm Gulf views, dedicated bike lanes, and public beach coves.",
+      "lat": 24.4769, "lng": 54.3422, "osm_ref": "relation/corniche-auh", "wikidata_qid": null,
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Runs roughly 8 km along Abu Dhabi’s northwestern shoreline.",
+      "hours_text": "Open 24 hours (lifeguards daylight only)",
+      "hours_last_checked": "2026-12-20T08:00:00Z",
+      "sources": [
+        {"source_type": "wikipedia", "source_name": "Wikipedia · Corniche Road", "source_url": "https://en.wikipedia.org/wiki/Corniche_Road,_Abu_Dhabi", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-12T08:00:00Z"},
+        {"source_type": "osm", "source_name": "OpenStreetMap · Corniche", "source_url": "https://www.openstreetmap.org", "license_id": "ODbL-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-18T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "qasr-al-hosn", "area_id": "ae-auh-corniche", "category": "history",
+      "name_en": "Qasr Al Hosn", "name_ar": "قصر الحصن",
+      "summary_en": "Abu Dhabi’s oldest standing stone building, enclosing a coral-stone watchtower and House of Artisans.",
+      "lat": 24.4823, "lng": 54.3547, "osm_ref": "way/qasr-al-hosn", "wikidata_qid": "Q7267054",
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Historic coral-and-sea-stone watchtower marking Abu Dhabi’s earliest urban settlement.",
+      "hours_text": "Daily 09:00–20:00 (Fri 14:00–22:00)",
+      "hours_last_checked": "2026-12-21T16:00:00Z",
+      "sources": [
+        {"source_type": "wikipedia", "source_name": "Wikipedia · Qasr Al Hosn", "source_url": "https://en.wikipedia.org/wiki/Qasr_Al_Hosn", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-10T08:00:00Z"},
+        {"source_type": "wikidata", "source_name": "Wikidata · Q7267054", "source_url": "https://www.wikidata.org/wiki/Q7267054", "license_id": "CC0-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-14T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "reem-park", "area_id": "ae-auh-reem", "category": "scenery",
+      "name_en": "Reem Central Park", "name_ar": "حديقة الريم المركزية",
+      "summary_en": "Canal-side neighborhood park with shaded paths, skate plaza, waterfront terrace, and tower views.",
+      "lat": 24.4932, "lng": 54.4066, "osm_ref": "way/reem-central-park", "wikidata_qid": null,
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Opened to the public in December 2018 on Al Reem Island.",
+      "hours_text": "Daily 06:00–23:00",
+      "hours_last_checked": "2026-12-20T08:00:00Z",
+      "sources": [
+        {"source_type": "osm", "source_name": "OpenStreetMap · Reem Park", "source_url": "https://www.openstreetmap.org", "license_id": "ODbL-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-18T08:00:00Z"},
+        {"source_type": "wikivoyage", "source_name": "Wikivoyage · Abu Dhabi", "source_url": "https://en.wikivoyage.org/wiki/Abu_Dhabi", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-09T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "reem-mall", "area_id": "ae-auh-reem", "category": "mall",
+      "name_en": "Reem Mall", "name_ar": "ريم مول",
+      "summary_en": "Indoor neighborhood mall housing Snow Abu Dhabi, dining terraces, and air-conditioned evening walks.",
+      "lat": 24.4963, "lng": 54.3964, "osm_ref": "way/reem-mall", "wikidata_qid": "Q60774011",
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Soft-opened Feb 16, 2023; official grand opening held May 29, 2024.",
+      "hours_text": "Sun–Thu 10:00–22:00 · Fri–Sat 10:00–00:00",
+      "hours_last_checked": "2026-12-22T12:00:00Z",
+      "sources": [
+        {"source_type": "wikipedia", "source_name": "Wikipedia · Reem Mall", "source_url": "https://en.wikipedia.org/wiki/Reem_Mall", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-14T08:00:00Z"},
+        {"source_type": "wikidata", "source_name": "Wikidata · Q60774011", "source_url": "https://www.wikidata.org/wiki/Q60774011", "license_id": "CC0-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-07T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "reem-corner-kitchen", "area_id": "ae-auh-reem", "category": "food",
+      "name_en": "Marina Corner Kitchen", "name_ar": "مطبخ زاوية المارينا",
+      "summary_en": "Casual canal-view café offering Arabic breakfast trays, vegetarian flatbreads, and filter coffee.",
+      "lat": 24.4980, "lng": 54.4025, "osm_ref": null, "wikidata_qid": null,
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": true, "sponsor_label": "Sponsored · Pilot disclosure example",
+      "fact_en": "Sample sponsored listing demonstrating mandatory transparent disclosure.",
+      "hours_text": "Daily 08:00–22:30",
+      "hours_last_checked": "2026-12-20T08:00:00Z",
+      "sources": [
+        {"source_type": "partner_disclosed", "source_name": "Waynote Pilot Partner", "source_url": "https://waynote.example/disclosure", "license_id": "Partner-Disclosed", "cache_allowed_offline": true, "retrieved_at": "2026-12-20T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "saadiyat-kayak", "area_id": "ae-auh-saadiyat", "category": "experience",
+      "name_en": "Evening Mangrove Kayak", "name_ar": "تجديف القرم المسائي",
+      "summary_en": "Calm sunrise or dusk paddling loop through tidal channels sheltering herons and young mangroves.",
+      "lat": 24.5250, "lng": 54.4260, "osm_ref": "relation/mangrove-zone", "wikidata_qid": null,
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Low-impact coastal wildlife zone — keep noise minimal near nesting banks.",
+      "hours_text": "Sunrise & 16:30 sessions (tide dependent)",
+      "hours_last_checked": "2026-12-19T08:00:00Z",
+      "sources": [
+        {"source_type": "wikivoyage", "source_name": "Wikivoyage · Abu Dhabi", "source_url": "https://en.wikivoyage.org/wiki/Abu_Dhabi", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-11T08:00:00Z"},
+        {"source_type": "osm", "source_name": "OpenStreetMap · Reserve", "source_url": "https://www.openstreetmap.org", "license_id": "ODbL-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-18T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "burj-khalifa", "area_id": "ae-dxb-downtown", "category": "scenery",
+      "name_en": "Burj Khalifa", "name_ar": "برج خليفة",
+      "summary_en": "World’s tallest building, sculpted in a stepped Y-plan inspired by the desert spider lily.",
+      "lat": 25.1972, "lng": 55.2744, "osm_ref": "way/162441797", "wikidata_qid": "Q12495",
+      "google_place_id": "ChIJS9tZ4uNCXz4RXd8xQ1X6Y9c",
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "828 m roof/tip height (829.8 m antenna); opened Jan 4, 2010.",
+      "hours_text": "Observatory slots vary (book ahead)",
+      "hours_last_checked": "2026-12-22T15:00:00Z",
+      "sources": [
+        {"source_type": "wikipedia", "source_name": "Wikipedia · Burj Khalifa", "source_url": "https://en.wikipedia.org/wiki/Burj_Khalifa", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-16T08:00:00Z"},
+        {"source_type": "wikidata", "source_name": "Wikidata · Q12495", "source_url": "https://www.wikidata.org/wiki/Q12495", "license_id": "CC0-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-12T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "souk-al-bahar", "area_id": "ae-dxb-downtown", "category": "mall",
+      "name_en": "Souk Al Bahar", "name_ar": "سوق البحار",
+      "summary_en": "Low-rise sandstone market linked to Dubai Mall by a footbridge facing the fountain lake.",
+      "lat": 25.1943, "lng": 55.2764, "osm_ref": "way/souk-al-bahar", "wikidata_qid": null,
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": false, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Traditional wind-tower silhouettes paired with lakefront dining terraces.",
+      "hours_text": "Daily 10:00–22:00 (dining later)",
+      "hours_last_checked": "2026-12-21T11:00:00Z",
+      "sources": [
+        {"source_type": "osm", "source_name": "OpenStreetMap · Souk Al Bahar", "source_url": "https://www.openstreetmap.org", "license_id": "ODbL-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-17T08:00:00Z"},
+        {"source_type": "wikivoyage", "source_name": "Wikivoyage · Dubai", "source_url": "https://en.wikivoyage.org/wiki/Dubai", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-13T08:00:00Z"}
+      ]
+    },
+    {
+      "id": "emirati-table-dxb", "area_id": "ae-dxb-downtown", "category": "food",
+      "name_en": "Boulevard Emirati Table", "name_ar": "المائدة الإماراتية بالبوليفارد",
+      "summary_en": "Quiet courtyard dining serving traditional harees, saffron machboos, and crisp regag.",
+      "lat": 25.1960, "lng": 55.2720, "osm_ref": "node/emirati-table-dxb", "wikidata_qid": null,
+      "google_place_id": null,
+      "is_halal": true, "is_vegetarian": true, "is_sponsored": false, "sponsor_label": null,
+      "fact_en": "Halal kitchen with labeled vegetarian rice and flatbread options.",
+      "hours_text": "Daily 12:00–23:00",
+      "hours_last_checked": "2026-12-20T08:00:00Z",
+      "sources": [
+        {"source_type": "osm", "source_name": "OpenStreetMap · Node", "source_url": "https://www.openstreetmap.org", "license_id": "ODbL-1.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-19T08:00:00Z"},
+        {"source_type": "wikivoyage", "source_name": "Wikivoyage · Dubai", "source_url": "https://en.wikivoyage.org/wiki/Dubai", "license_id": "CC-BY-SA-4.0", "cache_allowed_offline": true, "retrieved_at": "2026-12-13T08:00:00Z"}
+      ]
+    }
+  ]
+}

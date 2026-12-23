@@ -1,0 +1,33 @@
+{
+  "version": "2026.12.1",
+  "generated_at": "2026-12-22T20:00:00Z",
+  "packs": [
+    {
+      "pack_id": "ae-auh",
+      "version": "2026.12.1",
+      "file": "ae-auh.sqlite",
+      "bytes": 45056,
+      "sha256": "a52e543e33699e6889aebaa1eee036988b448c0e5768dcdec63a1c6a71bbfdde",
+      "area_count": 5,
+      "place_count": 9
+    },
+    {
+      "pack_id": "ae-dxb",
+      "version": "2026.12.1",
+      "file": "ae-dxb.sqlite",
+      "bytes": 45056,
+      "sha256": "d0684cecda44765d9985598d2422fe5f46fd95ac50c154183680114ee4ffeb55",
+      "area_count": 3,
+      "place_count": 3
+    },
+    {
+      "pack_id": "ae-pilot-all",
+      "version": "2026.12.1",
+      "file": "ae-pilot-all.sqlite",
+      "bytes": 69632,
+      "sha256": "cba5a3a4466dd9c542c6646d982e7329b4b28c493334de115efc33645556d0a8",
+      "area_count": 7,
+      "place_count": 12
+    }
+  ]
+}
